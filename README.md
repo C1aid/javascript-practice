@@ -2,4 +2,5 @@
 My JavaScript practice and roadmap.sh projects.
 
 ## Projects
-- [Greeting Builder](https://roadmap.sh/projects/js-greeting-builder) — [Solution](./01-greeting-builder)
+- [Greeting Builder](https://roadmap.sh/projects/js-greeting-builder) - [Solution](./01-greeting-builder)
+- [Temperature Converter](https://roadmap.sh/projects/js-temperature-converter) - [Solution](./02-temperature-converter/)
